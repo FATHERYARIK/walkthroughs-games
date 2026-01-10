@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# Перенаправление запросов к статичным файлам непосредственно в public
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -f [OR]
+RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -d
+RewriteRule ^(.*)$ /public/$1 [L]
+RewriteRule ^robots\.txt$ /public/robots.txt [L,NC,R=301]
+RewriteRule ^sitemap\.xml$ /public/sitemap.xml [L,NC,R=301]
+
+
+# Перенаправление всех остальных HTTP запросов в index.php в папке public
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ /public/index.php?$1 [L,QSA]

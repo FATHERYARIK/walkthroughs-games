@@ -1,0 +1,37 @@
+{
+    "name": "No Comment Games",
+    "short_name": "NCG",
+    "icons": [
+      {
+        "src": "{{ asset('resources/img/16x16.png') }}",
+        "sizes": "16x16",
+        "type": "image/png"
+      },
+      {
+        "src": "{{ asset('resources/img/32x32.png') }}",
+        "sizes": "32x32",
+        "type": "image/png"
+      },
+      {
+        "src": "{{ asset('resources/img/96x96.png') }}",
+        "sizes": "96x96",
+        "type": "image/png"
+      },
+      {
+        "src": "{{ asset('resources/img/180x180.png') }}",
+        "sizes": "180x180",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "{{ asset('resources/img/144x144.png') }}",
+        "sizes": "144x144",
+        "type": "image/png",
+        "purpose": "any maskable"
+      }
+    ],
+    "background_color": "#1E1E2D",
+    "display": "standalone",
+    "theme_color": "#1E1E2D"
+  }
+  

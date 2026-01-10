@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /login/
+Disallow: /logout/
+Disallow: /register/
+Disallow: /password/
+Disallow: /admin/
+Disallow: /public/
+Disallow: /_ignition/
+Host: nocomment.games
+Sitemap: https://nocomment.games/sitemap.xml
